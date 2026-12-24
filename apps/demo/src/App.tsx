@@ -567,7 +567,8 @@ function Footer() {
   return (
     <footer className="footer">
       <div>
-        <strong>Defter</strong> — Turkish for <em>ledger / notebook</em>. MIT licensed.
+        <strong>Defter</strong> — Turkish for <em>ledger / notebook</em>. MIT licensed. By{' '}
+        <a href="https://cagdas.io" rel="author">Çağdaş Salur</a>.
       </div>
       <div className="footer__links">
         <a href="https://github.com/zcag/defter">GitHub</a>

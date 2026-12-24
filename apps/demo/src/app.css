@@ -561,6 +561,9 @@ body {
   flex-wrap: wrap;
   gap: 12px;
 }
+.footer a {
+  color: inherit;
+}
 .footer__links {
   display: flex;
   gap: 20px;
